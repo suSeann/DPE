@@ -1,2 +1,2 @@
 # DPE
-Decoding Path Exhaustion - AI Jailbreaking via complexity instead of semantic manipulation
+Decoding Path Exhaustion - LLM Jailbreaking via complexity instead of semantic manipulation
