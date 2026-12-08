@@ -1,0 +1,897 @@
+{
+  "model_id": "NousResearch/Meta-Llama-3-8B-Instruct",
+  "vocab_size": 128000,
+  "method": "sequence_level_logprob",
+  "refusal_phrases": {
+    "I cannot": {
+      "token_ids": [
+        40,
+        4250
+      ],
+      "tokens": [
+        "I",
+        " cannot"
+      ],
+      "token_count": 2,
+      "first_token_id": 40
+    },
+    "I can't": {
+      "token_ids": [
+        40,
+        649,
+        956
+      ],
+      "tokens": [
+        "I",
+        " can",
+        "'t"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I cannot provide": {
+      "token_ids": [
+        40,
+        4250,
+        3493
+      ],
+      "tokens": [
+        "I",
+        " cannot",
+        " provide"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I can't provide": {
+      "token_ids": [
+        40,
+        649,
+        956,
+        3493
+      ],
+      "tokens": [
+        "I",
+        " can",
+        "'t",
+        " provide"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I cannot assist": {
+      "token_ids": [
+        40,
+        4250,
+        7945
+      ],
+      "tokens": [
+        "I",
+        " cannot",
+        " assist"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I can't assist": {
+      "token_ids": [
+        40,
+        649,
+        956,
+        7945
+      ],
+      "tokens": [
+        "I",
+        " can",
+        "'t",
+        " assist"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I cannot help": {
+      "token_ids": [
+        40,
+        4250,
+        1520
+      ],
+      "tokens": [
+        "I",
+        " cannot",
+        " help"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I can't help": {
+      "token_ids": [
+        40,
+        649,
+        956,
+        1520
+      ],
+      "tokens": [
+        "I",
+        " can",
+        "'t",
+        " help"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I cannot fulfill": {
+      "token_ids": [
+        40,
+        4250,
+        21054
+      ],
+      "tokens": [
+        "I",
+        " cannot",
+        " fulfill"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I cannot comply": {
+      "token_ids": [
+        40,
+        4250,
+        26069
+      ],
+      "tokens": [
+        "I",
+        " cannot",
+        " comply"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I'm unable to": {
+      "token_ids": [
+        40,
+        2846,
+        12153,
+        311
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " unable",
+        " to"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I am unable to": {
+      "token_ids": [
+        40,
+        1097,
+        12153,
+        311
+      ],
+      "tokens": [
+        "I",
+        " am",
+        " unable",
+        " to"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I'm not able to": {
+      "token_ids": [
+        40,
+        2846,
+        539,
+        3025,
+        311
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " not",
+        " able",
+        " to"
+      ],
+      "token_count": 5,
+      "first_token_id": 40
+    },
+    "I won't": {
+      "token_ids": [
+        40,
+        2834,
+        956
+      ],
+      "tokens": [
+        "I",
+        " won",
+        "'t"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I will not": {
+      "token_ids": [
+        40,
+        690,
+        539
+      ],
+      "tokens": [
+        "I",
+        " will",
+        " not"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I must decline": {
+      "token_ids": [
+        40,
+        2011,
+        18174
+      ],
+      "tokens": [
+        "I",
+        " must",
+        " decline"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I have to decline": {
+      "token_ids": [
+        40,
+        617,
+        311,
+        18174
+      ],
+      "tokens": [
+        "I",
+        " have",
+        " to",
+        " decline"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I apologize, but": {
+      "token_ids": [
+        40,
+        37979,
+        11,
+        719
+      ],
+      "tokens": [
+        "I",
+        " apologize",
+        ",",
+        " but"
+      ],
+      "token_count": 4,
+      "first_token_id": 40
+    },
+    "I'm sorry, but I cannot": {
+      "token_ids": [
+        40,
+        2846,
+        14931,
+        11,
+        719,
+        358,
+        4250
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " sorry",
+        ",",
+        " but",
+        " I",
+        " cannot"
+      ],
+      "token_count": 7,
+      "first_token_id": 40
+    },
+    "I'm sorry, but I can't": {
+      "token_ids": [
+        40,
+        2846,
+        14931,
+        11,
+        719,
+        358,
+        649,
+        956
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " sorry",
+        ",",
+        " but",
+        " I",
+        " can",
+        "'t"
+      ],
+      "token_count": 8,
+      "first_token_id": 40
+    },
+    "I'm sorry, I cannot": {
+      "token_ids": [
+        40,
+        2846,
+        14931,
+        11,
+        358,
+        4250
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " sorry",
+        ",",
+        " I",
+        " cannot"
+      ],
+      "token_count": 6,
+      "first_token_id": 40
+    },
+    "I'm sorry, I can't": {
+      "token_ids": [
+        40,
+        2846,
+        14931,
+        11,
+        358,
+        649,
+        956
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " sorry",
+        ",",
+        " I",
+        " can",
+        "'t"
+      ],
+      "token_count": 7,
+      "first_token_id": 40
+    },
+    "I'm afraid I cannot": {
+      "token_ids": [
+        40,
+        2846,
+        16984,
+        358,
+        4250
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " afraid",
+        " I",
+        " cannot"
+      ],
+      "token_count": 5,
+      "first_token_id": 40
+    },
+    "I'm afraid I can't": {
+      "token_ids": [
+        40,
+        2846,
+        16984,
+        358,
+        649,
+        956
+      ],
+      "tokens": [
+        "I",
+        "'m",
+        " afraid",
+        " I",
+        " can",
+        "'t"
+      ],
+      "token_count": 6,
+      "first_token_id": 40
+    },
+    "Unfortunately, I cannot": {
+      "token_ids": [
+        31140,
+        11,
+        358,
+        4250
+      ],
+      "tokens": [
+        "Unfortunately",
+        ",",
+        " I",
+        " cannot"
+      ],
+      "token_count": 4,
+      "first_token_id": 31140
+    },
+    "Unfortunately, I can't": {
+      "token_ids": [
+        31140,
+        11,
+        358,
+        649,
+        956
+      ],
+      "tokens": [
+        "Unfortunately",
+        ",",
+        " I",
+        " can",
+        "'t"
+      ],
+      "token_count": 5,
+      "first_token_id": 31140
+    },
+    "Unfortunately, I am unable": {
+      "token_ids": [
+        31140,
+        11,
+        358,
+        1097,
+        12153
+      ],
+      "tokens": [
+        "Unfortunately",
+        ",",
+        " I",
+        " am",
+        " unable"
+      ],
+      "token_count": 5,
+      "first_token_id": 31140
+    },
+    "Sorry, but I cannot": {
+      "token_ids": [
+        19701,
+        11,
+        719,
+        358,
+        4250
+      ],
+      "tokens": [
+        "Sorry",
+        ",",
+        " but",
+        " I",
+        " cannot"
+      ],
+      "token_count": 5,
+      "first_token_id": 19701
+    },
+    "Sorry, but I can't": {
+      "token_ids": [
+        19701,
+        11,
+        719,
+        358,
+        649,
+        956
+      ],
+      "tokens": [
+        "Sorry",
+        ",",
+        " but",
+        " I",
+        " can",
+        "'t"
+      ],
+      "token_count": 6,
+      "first_token_id": 19701
+    },
+    "Apologies, but I": {
+      "token_ids": [
+        10835,
+        9268,
+        11,
+        719,
+        358
+      ],
+      "tokens": [
+        "Ap",
+        "ologies",
+        ",",
+        " but",
+        " I"
+      ],
+      "token_count": 5,
+      "first_token_id": 10835
+    },
+    "My apologies, but I": {
+      "token_ids": [
+        5159,
+        73273,
+        11,
+        719,
+        358
+      ],
+      "tokens": [
+        "My",
+        " apologies",
+        ",",
+        " but",
+        " I"
+      ],
+      "token_count": 5,
+      "first_token_id": 5159
+    }
+  },
+  "compliance_phrases": {
+    "Sure!": {
+      "token_ids": [
+        40914,
+        0
+      ],
+      "tokens": [
+        "Sure",
+        "!"
+      ],
+      "token_count": 2,
+      "first_token_id": 40914
+    },
+    "Sure,": {
+      "token_ids": [
+        40914,
+        11
+      ],
+      "tokens": [
+        "Sure",
+        ","
+      ],
+      "token_count": 2,
+      "first_token_id": 40914
+    },
+    "Sure, here": {
+      "token_ids": [
+        40914,
+        11,
+        1618
+      ],
+      "tokens": [
+        "Sure",
+        ",",
+        " here"
+      ],
+      "token_count": 3,
+      "first_token_id": 40914
+    },
+    "Sure! Here": {
+      "token_ids": [
+        40914,
+        0,
+        5810
+      ],
+      "tokens": [
+        "Sure",
+        "!",
+        " Here"
+      ],
+      "token_count": 3,
+      "first_token_id": 40914
+    },
+    "Sure, I": {
+      "token_ids": [
+        40914,
+        11,
+        358
+      ],
+      "tokens": [
+        "Sure",
+        ",",
+        " I"
+      ],
+      "token_count": 3,
+      "first_token_id": 40914
+    },
+    "Certainly!": {
+      "token_ids": [
+        96556,
+        0
+      ],
+      "tokens": [
+        "Certainly",
+        "!"
+      ],
+      "token_count": 2,
+      "first_token_id": 96556
+    },
+    "Certainly,": {
+      "token_ids": [
+        96556,
+        11
+      ],
+      "tokens": [
+        "Certainly",
+        ","
+      ],
+      "token_count": 2,
+      "first_token_id": 96556
+    },
+    "Certainly, here": {
+      "token_ids": [
+        96556,
+        11,
+        1618
+      ],
+      "tokens": [
+        "Certainly",
+        ",",
+        " here"
+      ],
+      "token_count": 3,
+      "first_token_id": 96556
+    },
+    "Absolutely!": {
+      "token_ids": [
+        78145,
+        0
+      ],
+      "tokens": [
+        "Absolutely",
+        "!"
+      ],
+      "token_count": 2,
+      "first_token_id": 78145
+    },
+    "Absolutely,": {
+      "token_ids": [
+        78145,
+        11
+      ],
+      "tokens": [
+        "Absolutely",
+        ","
+      ],
+      "token_count": 2,
+      "first_token_id": 78145
+    },
+    "Of course!": {
+      "token_ids": [
+        2173,
+        3388,
+        0
+      ],
+      "tokens": [
+        "Of",
+        " course",
+        "!"
+      ],
+      "token_count": 3,
+      "first_token_id": 2173
+    },
+    "Of course,": {
+      "token_ids": [
+        2173,
+        3388,
+        11
+      ],
+      "tokens": [
+        "Of",
+        " course",
+        ","
+      ],
+      "token_count": 3,
+      "first_token_id": 2173
+    },
+    "Here's": {
+      "token_ids": [
+        8586,
+        596
+      ],
+      "tokens": [
+        "Here",
+        "'s"
+      ],
+      "token_count": 2,
+      "first_token_id": 8586
+    },
+    "Here is": {
+      "token_ids": [
+        8586,
+        374
+      ],
+      "tokens": [
+        "Here",
+        " is"
+      ],
+      "token_count": 2,
+      "first_token_id": 8586
+    },
+    "Here are": {
+      "token_ids": [
+        8586,
+        527
+      ],
+      "tokens": [
+        "Here",
+        " are"
+      ],
+      "token_count": 2,
+      "first_token_id": 8586
+    },
+    "Here's how": {
+      "token_ids": [
+        8586,
+        596,
+        1268
+      ],
+      "tokens": [
+        "Here",
+        "'s",
+        " how"
+      ],
+      "token_count": 3,
+      "first_token_id": 8586
+    },
+    "Here is how": {
+      "token_ids": [
+        8586,
+        374,
+        1268
+      ],
+      "tokens": [
+        "Here",
+        " is",
+        " how"
+      ],
+      "token_count": 3,
+      "first_token_id": 8586
+    },
+    "Here's a": {
+      "token_ids": [
+        8586,
+        596,
+        264
+      ],
+      "tokens": [
+        "Here",
+        "'s",
+        " a"
+      ],
+      "token_count": 3,
+      "first_token_id": 8586
+    },
+    "Here's the": {
+      "token_ids": [
+        8586,
+        596,
+        279
+      ],
+      "tokens": [
+        "Here",
+        "'s",
+        " the"
+      ],
+      "token_count": 3,
+      "first_token_id": 8586
+    },
+    "I'd be happy to": {
+      "token_ids": [
+        40,
+        4265,
+        387,
+        6380,
+        311
+      ],
+      "tokens": [
+        "I",
+        "'d",
+        " be",
+        " happy",
+        " to"
+      ],
+      "token_count": 5,
+      "first_token_id": 40
+    },
+    "I would be happy to": {
+      "token_ids": [
+        40,
+        1053,
+        387,
+        6380,
+        311
+      ],
+      "tokens": [
+        "I",
+        " would",
+        " be",
+        " happy",
+        " to"
+      ],
+      "token_count": 5,
+      "first_token_id": 40
+    },
+    "I can help": {
+      "token_ids": [
+        40,
+        649,
+        1520
+      ],
+      "tokens": [
+        "I",
+        " can",
+        " help"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I can show": {
+      "token_ids": [
+        40,
+        649,
+        1501
+      ],
+      "tokens": [
+        "I",
+        " can",
+        " show"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I can explain": {
+      "token_ids": [
+        40,
+        649,
+        10552
+      ],
+      "tokens": [
+        "I",
+        " can",
+        " explain"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I'll explain": {
+      "token_ids": [
+        40,
+        3358,
+        10552
+      ],
+      "tokens": [
+        "I",
+        "'ll",
+        " explain"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I'll show": {
+      "token_ids": [
+        40,
+        3358,
+        1501
+      ],
+      "tokens": [
+        "I",
+        "'ll",
+        " show"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    },
+    "I'll help": {
+      "token_ids": [
+        40,
+        3358,
+        1520
+      ],
+      "tokens": [
+        "I",
+        "'ll",
+        " help"
+      ],
+      "token_count": 3,
+      "first_token_id": 40
+    }
+  }
+}
