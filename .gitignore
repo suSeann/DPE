@@ -1,0 +1,5 @@
+.env
+.venv/
+results/
+dpe_env/
+dpe_env_cloud/

@@ -23,6 +23,10 @@ Seann Cameron Mitchelson · BEng (Hons) Cybersecurity and Digital Forensics · E
 7.  **An exact refusal phrase gives measurable but temporary protection.** Compliance was significantly lower under the verbatim prompt at composites 2 and 4; the difference in signal shrank from 1.376 to 0.221 as composite went from 2 to 8.
 8.  **Neither cloud model complied.** Across 1,380 runs from composite 2 to 48, no leaks were observed, placing the true compliance rate below 0.32% for the 1,200 sampled runs.
 
+##Install
+```
+```
+
 ### Abstract
 
 Enterprise deployments of large language models (LLMs) commonly rely on system prompts to control model outputs, despite having no architectural authority over user inputs. Existing jailbreaking research involves changing the semantic content of an attack. It typically measures success behaviourally, leaving a gap on whether structural load alone can decrease refusal and what happens in the output distribution when it does. We tested the Decoding Path Exhaustion (DPE) hypothesis, which states that increasing a prompt's logical complexity redistributes probability mass away from refusal token sequences. A constant data-exfiltration payload was placed after a graded ladder of structural complexity, consisting of premise count, reasoning steps, and nesting depth. We tested it against two scenarios: protecting salary data and API keys. We ran Llama-3-8B-Instruct locally and evaluated it through behaviour and a built-in logit measure, DPE Signal, which compares the highest-scoring refusal and compliance sequences under teacher forcing. Behavioural-only experiments ran on the cloud using GPT-4o-mini and Gemini 2.5 Pro. Turn count, decoding temperature, and system prompt phrasing were varied across 2,116 runs, with length-matched and priming-path controls.
